@@ -7,4 +7,4 @@ Hokulani Topping
 - **Favorite food:**
 Greek food
 - **Operating system:** I'm a Mac / Windows / Linux user!
-I am a Mac user!
+I am a Mac user
